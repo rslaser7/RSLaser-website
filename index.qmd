@@ -8,6 +8,8 @@ about:
       href: https://github.com/rslaser7
     - text: GScholar
       url: https://scholar.google.com/citations?user=D5kTCYMAAAAJ&hl=en&oi=ao
+    - text: Email
+      url: mailto:rikki.laser@gmail.com
 
 ---
 

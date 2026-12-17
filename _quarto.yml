@@ -9,8 +9,8 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
       - Research.qmd
+      - about.qmd
       - test.qmd
 
 format:
