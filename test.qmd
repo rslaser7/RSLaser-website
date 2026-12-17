@@ -5,33 +5,33 @@ title: "Science art resources"
 
 #### Adults
 ::: {layout="[32,-2,32,-2,32]" layout-valign="bottom" layout-ncol="3"}
-![Prairie vole adult](images/PrairieVoleAdult2023RSL.png){height=2in} {{< downloadthis images/PrairieVoleAdult2023RSL.png dname="Adult_Prairie_Vole_RSL.png" >}}
+![Prairie vole adult](images/PrairieVoleAdult2023RSL.png){height=1.5in} {{< downloadthis images/PrairieVoleAdult2023RSL.png dname="Adult_Prairie_Vole_RSL.png" >}}
 
-![Prairie vole adult nursing](images/Vole_laying_on_side_with_pups_RSL.png){height=2in} {{< downloadthis images/P30_prairie_vole_juvenile_standing_RSL.png dname="Vole_laying_on_side_with_pups_RSL.png" >}}
+![Prairie vole adult nursing](images/Vole_laying_on_side_with_pups_RSL.png){height=1.5in} {{< downloadthis images/P30_prairie_vole_juvenile_standing_RSL.png dname="Vole_laying_on_side_with_pups_RSL.png" >}}
 
-![](images/Vole_covering_pups_RSL.png){height=2in} {{< downloadthis images/Vole_covering_pups_RSL.png dname="Vole_covering_pups_RSL.png" >}}
+![](images/Vole_covering_pups_RSL.png){height=1.5in} {{< downloadthis images/Vole_covering_pups_RSL.png dname="Vole_covering_pups_RSL.png" >}}
 :::
 
 
 
 #### Juveniles
 ::: {layout="[32,-2,32,-2,32]" layout-valign="bottom" layout-ncol="3"}
-![Prairie vole juvenile standing](images/P30_prairie_vole_juvenile_standing_RSL.png){height=2in} {{< downloadthis images/P30_prairie_vole_juvenile_standing_RSL.png dname="P30_prairie_vole_juvenile_standing_RSL.png" >}}
+![Prairie vole juvenile standing](images/P30_prairie_vole_juvenile_standing_RSL.png){height=1.5in} {{< downloadthis images/P30_prairie_vole_juvenile_standing_RSL.png dname="P30_prairie_vole_juvenile_standing_RSL.png" >}}
 
-![Prairie vole juvenile laying down](images/P30_prairie_vole_juvenile_laying_down_RSL.png){height=2in} {{< downloadthis images/P30_prairie_vole_juvenile_laying_down_RSL.png dname="P30_prairie_vole_juvenile_laying_down_RSL.png" >}}
+![Prairie vole juvenile laying down](images/P30_prairie_vole_juvenile_laying_down_RSL.png){height=1.5in} {{< downloadthis images/P30_prairie_vole_juvenile_laying_down_RSL.png dname="P30_prairie_vole_juvenile_laying_down_RSL.png" >}}
 
-![Prairie vole juvenile curled up](images/P30_prairie_vole_juvenile_curled_up_RSL.png){height=2in} {{< downloadthis images/P30_prairie_vole_juvenile_curled_up_RSL.png dname="P30_prairie_vole_juvenile_curled_up_RSL.png" >}}
+![Prairie vole juvenile curled up](images/P30_prairie_vole_juvenile_curled_up_RSL.png){height=1.5in} {{< downloadthis images/P30_prairie_vole_juvenile_curled_up_RSL.png dname="P30_prairie_vole_juvenile_curled_up_RSL.png" >}}
 :::
 
 
 
 #### Pups
 ::: {layout="[32,-2,32,-2,32]" layout-valign="bottom" layout-ncol="3"}
-![Prairie vole pup on belly](images/P4_prairie_vole_pup_on_belly_RSL.png){height=2in} {{< downloadthis images/P4_prairie_vole_pup_on_belly_RSL.png dname="P4_prairie_vole_pup_on_belly_RSL.png" >}}
+![Prairie vole pup on belly](images/P4_prairie_vole_pup_on_belly_RSL.png){height=1.5in} {{< downloadthis images/P4_prairie_vole_pup_on_belly_RSL.png dname="P4_prairie_vole_pup_on_belly_RSL.png" >}}
 
-![Prairie vole pup on side](images/P4_prairie_vole_pup_on_side_RSL.png){height=2in} {{< downloadthis images/P4_prairie_vole_pup_on_side_RSL.png dname="P4_prairie_vole_pup_on_side_RSL.png" >}}
+![Prairie vole pup on side](images/P4_prairie_vole_pup_on_side_RSL.png){height=1.5in} {{< downloadthis images/P4_prairie_vole_pup_on_side_RSL.png dname="P4_prairie_vole_pup_on_side_RSL.png" >}}
 
-![Prairie vole PND15 pup standing](images/P15_prairie_vole_pup_standing_RSL.png){height=2in} {{< downloadthis images/P15_prairie_vole_pup_standing_RSL.png dname="P15_prairie_vole_pup_standing_RSL.png" >}}
+![Prairie vole PND15 pup standing](images/P15_prairie_vole_pup_standing_RSL.png){height=1.5in} {{< downloadthis images/P15_prairie_vole_pup_standing_RSL.png dname="P15_prairie_vole_pup_standing_RSL.png" >}}
 :::
 
 
