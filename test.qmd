@@ -1,43 +1,29 @@
 ---
 title: "Science art resources"
-about:
-  template: trestles
-  image: images/Vole_covering_pups_RSL.png
 ---
-
+### Illustrations
 This is a test. Voles are very cute.
 
 To do: - add research blurbs + publications list - add illustrations and crochet patterns
 
-PDF test
-{{< downloadthis images/IncubatorSetup.pdf dname="test.pdf" >}}
+PDF test {{< downloadthis images/IncubatorSetup.pdf dname="test.pdf" >}}
 
-::::: columns
-::: {.column width="49%"}
-![Prairie vole parent covering pups](images/Vole_covering_pups_RSL.png)
-{{< downloadthis images/Vole_covering_pups_RSL.png dname="Vole_covering_pups_RSL.png" >}}
+100-4=96/3 = 32
+
+::: {layout="[32,-2,32,-2,32]" layout-valign="bottom" layout-ncol="3"}
+![Prairie vole adult](images/PrairieVoleAdult2023RSL.png) {{< downloadthis images/PrairieVoleAdult2023RSL.png dname="Adult_Prairie_Vole_RSL.png" >}}
+
+![Prairie vole juvenile standing](images/P30_prairie_vole_juvenile_standing_RSL.png) {{< downloadthis images/P30_prairie_vole_juvenile_standing_RSL.png dname="P30_prairie_vole_juvenile_standing_RSL.png" >}}
+
+![](images/P30_prairie_vole_juvenile_laying_down_RSL.png) {{< downloadthis images/P30_prairie_vole_juvenile_laying_down_RSL.png dname="P30_prairie_vole_juvenile_laying_down_RSL.png" >}}
+
+![](images/Vole_covering_pups_RSL.png) {{< downloadthis images/Vole_covering_pups_RSL.png dname="Vole_covering_pups_RSL.png" >}}
 :::
 
-::: {.column width="2%"}
-::: 
 
-::: {.column width="49%"}
-![Prairie vole juvenile laying down](images/P30_prairie_vole_juvenile_laying_down_RSL.png)
-{{< downloadthis images/P30_prairie_vole_juvenile_laying_down_RSL.png dname="P30_prairie_vole_juvenile_laying_down_RSL.png" >}}
+::: {layout="[49,-2,49]" layout-valign="bottom" layout-ncol="2"}
+![Prairie vole adult](images/PrairieVoleAdult2023RSL.png) {{< downloadthis images/PrairieVoleAdult2023RSL.png dname="Adult_Prairie_Vole_RSL.png" >}}
+
+![Prairie vole juvenile standing](images/P30_prairie_vole_juvenile_standing_RSL.png) {{< downloadthis images/P30_prairie_vole_juvenile_standing_RSL.png dname="P30_prairie_vole_juvenile_standing_RSL.png" >}}
 :::
-:::::
 
-
-<br>
-second test
-
-
-::::: {layout="[49,-2,49]" layout-valign="bottom" layout-ncol=2}
-
-![Prairie vole adult](images/PrairieVoleAdult2023RSL.png)
-{{< downloadthis images/PrairieVoleAdult2023RSL.png dname="Adult_Prairie_Vole_RSL.png" >}}
-
-![Prairie vole juvenile standing](images/P30_prairie_vole_juvenile_standing_RSL.png)
-{{< downloadthis images/P30_prairie_vole_juvenile_standing_RSL.png dname="P30_prairie_vole_juvenile_standing_RSL.png" >}}
-:::::
-i like the formatting of second test better

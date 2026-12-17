@@ -13,7 +13,7 @@ title: "Research"
 ::: 
 
 ::: {.column width="60%"}
-Developmental plasticity influences phenotype across an individual’s lifespan. Parental behavior, including alloparental caregiving provided by juveniles, shapes offspring behavioral and neural phenotype and enhances offspring survival. Similarly, developmental temperature impacts offspring phenotype, and acute temperature exposure affects parental behavior. However, little work has investigated how temperature and parental behavior jointly shape offspring behavioral phenotype. As part of my dissertation work, I test the hypothesis that temperature shapes offspring caregiving behavior through timing-dependent effects on parental behavior. First, I showed that acutely increasing ambient temperature led parents to cover pups less, exposing young to suboptimal temperatures more frequently (Laser and Ophir, 2026). Second, I investigated whether developmental and acute temperature interact with parenting received to affect offspring alloparenting behavior. I manipulated ambient temperature and recorded both the parental care offspring received as neonates and the alloparental behavior offspring later displayed as juveniles. Despite finding no effect of developmental temperature on offspring morphology, both developmental temperature and parenting received affected offspring alloparenting behavior. Overall, this work demonstrates that social and abiotic factors interactively shape phenotype across the lifespan and have implications for understanding development under environmental change.
+Developmental plasticity influences phenotype across an individual’s lifespan. Parental behavior, including alloparental caregiving provided by juveniles, shapes offspring behavioral and neural phenotype and enhances offspring survival. Similarly, developmental temperature impacts offspring phenotype, and acute temperature exposure affects parental behavior. However, little work has investigated how temperature and parental behavior jointly shape offspring behavioral phenotype. For my dissertation, I used the biparental prairie vole to identify how developmental temperature may directly and indirectly shape juvenile alloparental behavior. First, I showed that acutely increasing ambient temperature led parents to cover pups less, exposing young to suboptimal temperatures more frequently ([Laser and Ophir, 2026](https://www.sciencedirect.com/science/article/pii/S0003347226001314)). Second, I investigated how developmental and acute temperature interact with parenting received to affect offspring alloparenting behavior. I manipulated ambient temperature and recorded both the parental care offspring received as neonates and the alloparental behavior offspring later displayed as juveniles. Developmental temperature and parenting received independently and interactively affected offspring alloparenting behavior. Third, I used bulk RNASeq to identify potential brain regions and molecular pathways underlying the impact of developmental temperature on juvenile alloparental behavior. Overall, this work demonstrates that social and abiotic factors interactively shape phenotype across the lifespan and have implications for understanding development of behavior and physiology under environmental change.
 :::
 :::::
 
@@ -32,3 +32,27 @@ Developmental plasticity influences phenotype across an individual’s lifespan.
 I started working in Mark Blumberg's lab during my first year at the University of Iowa. There, I worked on projects using transgenic mice to examine how and why gene deletions associated with motor difficulties in humans can affect neural and behavioral sensorimotor development. I began by assisting in using motion tracking to analyze myoclonic twitching, which is an internally generated, single-muscle jerk that provides proprioceptive feedback to the brain important for sensorimotor development. Then, I lead two independent projects investigating whether differences in twitching contributed to differences in (1) the structure of Primary Somatosensory Cortex (S1) and (2) development of self-grooming behavior. S1 remains my favorite brain region, as it shows a topographic map of the rodent on its brain one can visualize using cytochrome oxidase (left). Overall, working on these projects started my love for research and tapped into my fascination with understanding how individuals change across time.
 :::
 :::::
+
+
+### [Publication list](https://scholar.google.com/citations?user=D5kTCYMAAAAJ&hl=en&oi=sra)
+
+::::: columns
+::: {.column width="100%"}
+
+#### Peer-reviewed publications
+
+**Laser, R. S.**, & Ophir, A. G. (2026). Elevated ambient temperature reduces parental contact and alters caregiving posture in biparental prairie voles. Animal Behaviour, 237, 123594. [10.1016/j.anbehav.2026.123594] (https://doi.org/10.1016/j.anbehav.2026.123594)
+
+Gonzalez, M. Z., **Laser, R. S.**, Carrillo, S. C., Deng, X., Riley, E., Cassano‐Coleman, R. Y., ... & Mabry, S. A. (2025). Science democratization for rigor, relevance, and resilience. Developmental Psychobiology, 67(5), e70075. [https://doi.org/10.1002/dev.70075](https://doi.org/10.1002/dev.70075)
+
+
+#### Textbook chapters
+
+**Laser, R.S.** & Ophir, A. G. (2025). Pair bonding, mating systems, and hormones in vertebrates. [10.1016/B978-0-443-29068-8.00158-6](https://doi.org/10.1016/B978-0-443-29068-8.00158-6). 
+
+Please email me to request a PDF of any of these!
+
+:::
+:::::
+
+

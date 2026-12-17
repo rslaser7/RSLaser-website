@@ -1,9 +1,7 @@
 ---
-title: "About"
+title: "Mentoring and outreach"
 ---
 
-About this site
+I firmly believe research and science are the strongest, most innovative, and most relevant when they are inclusive and equitable. I strive to learn skills in inclusive mentoring, to make research and science accessible to my community, and to push for and contribute towards the systemic changes needed in academia to advance inclusivity and thus strong science.
 
-```{r}
-1 + 1
-```
+I have the privilege and honor of learning about science with undergraduate mentees and local community members in both my undergraduate and graduate experiences.
